@@ -125,7 +125,7 @@ Exemple de message publié sur `iotia/pc-01/detections` :
   - le code complet d'inférence, de transport MQTT, du worker et du tableau de bord ;
   - le manifeste de traçabilité et sommes SHA-256 des modèles (`code/device/recovery_manifest.json`) ;
   - les 27 visuels de référence des formats tunisiens (`docs/plates/`).
-- Les poids entraînés (`code/models/detector-v6.pt` — 6,22 Mo et `code/models/reader-v7.pt` — 49,04 Mo) et les environnements locaux (`.env*`, `.venv/`, `node_modules/`) sont exclus via `.gitignore`.
+- Les poids entraînés (`code/models/detector-v6.pt` — 6,22 Mo et `code/models/reader-v7.pt` — 49,04 Mo) sont inclus dans le dépôt. Les environnements locaux (`.env*`, `.venv/`, `node_modules/`) sont exclus via `.gitignore`.
 
 ---
 
