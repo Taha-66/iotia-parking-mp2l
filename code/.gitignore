@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+!.env.worker.example
+.venv/
+__pycache__/
+models/
+device/.state/
+scripts/.tmp/

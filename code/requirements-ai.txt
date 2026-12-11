@@ -1,0 +1,8 @@
+# AI inference packages (device/main.py --image / --camera)
+# Versions that worked on 12 Nov 2026 (Python 3.14, CPU only).
+# Install torch/torchvision from the CPU index (see scripts/1_INSTALL.ps1).
+paho-mqtt==2.1.0
+ultralytics==8.4.211
+opencv-python==5.0.0.93
+pillow==13.0.0
+numpy==2.5.4

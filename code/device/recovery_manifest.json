@@ -1,0 +1,23 @@
+[
+  {
+    "source_archive": "output/colab/plate-reader-v7.zip",
+    "member": "training_snapshot/number_reader_v7.py",
+    "recovered_to": "device/vendor/number_reader_v7.py",
+    "sha256": "f16a9cebe5b1d7bcfda4f4efbe112110792fd5fb2bef4f8ff1c3a97adc8b43ad",
+    "bytes": 36066
+  },
+  {
+    "source_archive": "plate_reader_v7_a-20261012T152149Z-1-001.zip",
+    "member": "plate_reader_v7_a/best.pt",
+    "recovered_to": "models/reader-v7.pt",
+    "sha256": "29815895913f981f16b62408b9c2f8b6fceb49260be144ec86bd41c6360d7909",
+    "bytes": 49042162
+  },
+  {
+    "source_archive": "vehicle_detector_v6_results.zip",
+    "member": "weights/best.pt",
+    "recovered_to": "models/detector-v6.pt",
+    "sha256": "9387e44dafe047b01ce79bef70a9d1d4c2356c37e9e22d4d905f4e3669f815b9",
+    "bytes": 6223722
+  }
+]

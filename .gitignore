@@ -1,0 +1,13 @@
+.vscode/
+.env*
+!.env.example
+!.env.worker.example
+node_modules/
+.venv/
+.next/
+out/
+__pycache__/
+models/
+.temp/
+device/.state/
+scripts/.tmp/
